@@ -15,7 +15,7 @@ Where p = ∂z/∂x  and q = ∂z/∂y &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
 The error will then be the abrupt dispersion in the slope as maintained by the RI. These come as lines, but we need it in the form of area, so we reverse the process and perform a slope operation to get the areas where there is a possibility of error.  <br />
 In order to do this the RI was calculated and since it represents the variability in a terrain, the non-variable parts that are later extracted from the DEM will most likely be an error. This can be demonstrated by the Figure 2.
 </p>
-<img src="https://i.imgur.com/DbJ7viX.png" width="400" height="300"> <img  src="https://i.imgur.com/jCthrqP.png" width="400" height="300"> 
+<img src="https://i.imgur.com/DbJ7viX.png" width="300" height="300"> <img  src="https://i.imgur.com/jCthrqP.png" width="300" height="300"> 
 
 *Figure 2: Possible error extraction from a user defined DEM* 
 
