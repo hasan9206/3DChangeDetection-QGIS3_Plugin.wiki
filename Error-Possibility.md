@@ -15,4 +15,13 @@ Where p = ∂z/∂x  and q = ∂z/∂y &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
 The error will then be the abrupt dispersion in the slope as maintained by the RI. These come as lines, but we need it in the form of area, so we reverse the process and perform a slope operation to get the areas where there is a possibility of error.  <br />
 In order to do this the RI was calculated and since it represents the variability in a terrain, the non-variable parts that are later extracted from the DEM will most likely be an error. This can be demonstrated by the Figure 2.
 </p>
+<img src="https://i.imgur.com/DbJ7viX.png" width="400" height="300"> <img  src="https://i.imgur.com/jCthrqP.png" width="400" height="300"> 
 
+*Figure 2: Possible error extraction from a user defined DEM* 
+
+<p align="justify" >
+This is necessary as an increase in DEM error leads to an increase in error for surface derivatives. This error propagates to the change detection and the entire result will be faulty. To further increase the capabilities of the tool, Gaussian spatial autocorrelation models with predefined number of sills will later be implemented. Although it should be noted that spatial autocorrelation models will have varying effects on the error propagation analysis depending on the application(Ã & Sarjakoski, 2005).  <br /><br /><br /><br />
+Ã, J. O., & Sarjakoski, T. (2005). Error propagation of DEM-based surface derivatives. Computers & Geosciences, 31, 1015–1027. https://doi.org/10.1016/j.cageo.2005.02.014 <br />
+Riley, S. J., S. D. DeGloria and R. Elliot (1999). A terrain ruggedness index that quantifies topographic heterogeneity, Intermountain Journal of Sciences, vol. 5, No. 1-4,1999.
+
+</p>
