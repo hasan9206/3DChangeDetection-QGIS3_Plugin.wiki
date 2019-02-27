@@ -11,3 +11,6 @@
 5. This is the output and it prompts the user to save it in their desired location.
 
 6. The error probability map which is optional will show the areas in the study area that are possibly prone to DEM errors.
+
+
+*The Plugin is currently designed to work with 'GeoTiffs' for rasters*
