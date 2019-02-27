@@ -14,7 +14,7 @@ The first example use case is a quick analysis of the changes in a particular wa
 <img src="https://i.imgur.com/XaIUCaQ.png" width="960" height="500"> <br/>
 <i>Figure 4: The Outputs in 3D View <i/>
 
-<h3>2. Damage assessment in a Disaster<h3/>
+<h3>2. Damage assessment in a Disaster.<h3/>
 <p align="justify">
 One of the main reasons behind the development of the 3DCD plugin was its potential for initial damage assessment using the High Resolution DSMs typically derived from UAS. The spread of UAS has meant that it is becoming easier to obtain good high quality data, but converting this data into actionable knowledge is often a cumbersome process. The 3DCD plugin aims to make this process painless, easy and accessible.
 
