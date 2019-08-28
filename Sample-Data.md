@@ -1,0 +1,3 @@
+The link below leads to a Google Drive folder containing sample data that can be used to test the functionality and practice with the options of the plugin. The folder contains two river DEMs collected by an Unmanned Aircraft System (UAS) at two different times. One DEM is from 2008 and the other from 2010. The DEM data for testing was obtained from the [Riverscapes Consortium](http://gcd.riverscapes.xyz/example-data-sets.html). In addition, there is also a shapefile in the testing data that can be used with the DEMs to show or test the clipping with a mask feature of the plugin for study area extents or focuses. 
+
+[Sample Data Folder](https://drive.google.com/drive/folders/1lcKrC_pfpjIexIh5DTwib_cl7BJVfiYM?usp=sharing)
